@@ -1,5 +1,6 @@
-DOMAIN-SUFFIX,push.apple.com
-DOMAIN-SUFFIX,akadns.net
+# [修复说明] push.apple.com 已由 Direct.list 的 apple.com 覆盖，删除重复项。
+# [修复说明] akadns.net 会误覆盖无关主机，收窄到仓库已有的 Apple 推送后缀。
+DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-KEYWORD,apple.com.edgekey.net
 
 IP-CIDR,17.249.0.0/16,no-resolve

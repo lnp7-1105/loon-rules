@@ -1,0 +1,4 @@
+# TikTok 补充规则：与 TikTok 订阅同策略。
+# 在 Loon [Rule] 中放在 TikTok 订阅之后、Static.list 之前。
+# tiktokminis.us 不在 TikTok.lsr 中（2026-12-10 镜像核对），Static.list 已删除，改放这里补足。
+DOMAIN-SUFFIX,tiktokminis.us

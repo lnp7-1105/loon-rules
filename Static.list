@@ -9,7 +9,7 @@ DOMAIN-SUFFIX,px-cloud.net
 DOMAIN-SUFFIX,roogoo.com
 DOMAIN-SUFFIX,roogoo.shop
 DOMAIN-SUFFIX,roogoo.online
-DOMAIN-SUFFIX,paypalobjects.com
+# [修复说明] paypalobjects.com 已由前置 PayPal.lsr 覆盖，删除重复项。
 
 # > 社交媒体 (Meta / X / LinkedIn / Line)
 DOMAIN-SUFFIX,instagram.com
@@ -36,19 +36,10 @@ DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,nflxext.com
 DOMAIN-SUFFIX,shopify.com
-DOMAIN-SUFFIX,tiktokcdn-us.com
-DOMAIN-SUFFIX,tiktokv.us
-DOMAIN-SUFFIX,tiktokv.com
-DOMAIN-SUFFIX,tiktokv.eu
-DOMAIN-SUFFIX,tiktokminis.us
+# [修复说明] TikTok CDN/视频域交由前置 TikTok.lsr；tiktokminis.us 移至 TikTok 同策略补充列表。
 DOMAIN-SUFFIX,devvit.net
 DOMAIN-SUFFIX,redditspace.com
 
 # > AI 大模型与防风控 (OpenAI / Claude / Grok)
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,sora.com
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,grok.com
+# [修复说明] 以下六个根域已由前置 AI.lsr 覆盖，避免重复维护。
 DOMAIN-SUFFIX,siftscience.com

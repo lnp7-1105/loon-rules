@@ -1,0 +1,4 @@
+# Office / OneDrive 登录鉴权与主体流量同策略（代理）。
+# 在 Loon [Rule] 中放在 Direct.list 之前、走 Proxy 策略；只覆盖两个登录主机，不动 microsoftonline.com / live.com 整个后缀。
+DOMAIN,login.microsoftonline.com
+DOMAIN,login.live.com
