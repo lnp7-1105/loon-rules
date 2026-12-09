@@ -1,4 +1,8 @@
 # TikTok 补充规则：与 TikTok 订阅同策略。
-# 在 Loon [Rule] 中放在 TikTok 订阅之后、Static.list 之前。
-# tiktokminis.us 不在 TikTok.lsr 中（2026-12-10 镜像核对），Static.list 已删除，改放这里补足。
-DOMAIN-SUFFIX,tiktokminis.us
+# 在 Loon [Rule] 中放在 Direct.list 之前：这 5 个 byteimg 精确主机先按 TikTok 策略走，其余 byteimg.com 子域仍由 Direct.list 的 byteimg.com 直连。
+# TikTok.lsr 只含这 5 个 byteimg 主机（2026-12-10 镜像核对）；bytedance.com / bytedance.net 共享根域保留在 Direct.list 直连。
+DOMAIN,p1-tt-ipv6.byteimg.com
+DOMAIN,p1-tt.byteimg.com
+DOMAIN,p26-tt.byteimg.com
+DOMAIN,p3-tt-ipv6.byteimg.com
+DOMAIN,p9-tt.byteimg.com

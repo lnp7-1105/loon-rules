@@ -1,5 +1,5 @@
-# [修复 2026-12-10] 已删前置订阅覆盖的 GitHub（5 项）/ Google（13 项）/ Speedtest（speedtest.net）重复项。
-# [保留] dns.google、googlevideo.com、adtrafficquality.google 不删：核对 Google.lsr 未含这三项，Proxy 是唯一覆盖。
+# [复审修正 2026-12-10] 已删前置订阅覆盖的 GitHub（5 项）/ Google（9 项）重复项。
+# [兜底保留] dns.google、googlevideo.com、adtrafficquality.google、recaptcha.net、app-analytics-services.com、run.app、crashlytics.com、speedtest.net 不删：这些是自建兜底，前置订阅失效后会失去覆盖（CN Domain 含 recaptcha.net、app-analytics-services.com 的直连规则）；dns.google 等三项前置靠 DOMAIN-KEYWORD,google 覆盖；crashlytics 实际以 Apple 订阅先命中为准，见 README 本地规则。
 DOMAIN-SUFFIX,381617.xyz
 # > IP 纯净度检测与代理工具
 DOMAIN,checkip.amazonaws.com
@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,check.place
 DOMAIN-SUFFIX,dns.google
 DOMAIN-SUFFIX,cfapi.workers.dev
 DOMAIN-SUFFIX,cfapi.net
+DOMAIN-SUFFIX,speedtest.net
 DOMAIN-SUFFIX,ipfinal.com
 
 # > 站长社区、免费图床与 VPS 商家
@@ -94,6 +95,7 @@ DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomassets.com
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,pushwoosh.com
 DOMAIN-SUFFIX,snapkit.com
 DOMAIN-SUFFIX,pse.is
@@ -102,6 +104,7 @@ DOMAIN-SUFFIX,getxbot.com
 DOMAIN-SUFFIX,getxbot.work
 DOMAIN-SUFFIX,freecarrierlookup.com
 DOMAIN-SUFFIX,livechatinc.com
+DOMAIN-SUFFIX,run.app
 DOMAIN-SUFFIX,api.aws
 
 # > 自建站点、个人博客与抓包小众域名
@@ -155,8 +158,10 @@ DOMAIN-SUFFIX,zze.cc
 # > App 归因追踪与崩溃监控 SDK
 DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,singular.net
+DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,commander1.com

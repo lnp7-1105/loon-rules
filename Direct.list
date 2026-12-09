@@ -60,8 +60,10 @@ DOMAIN-SUFFIX,hzchengdun.com
 DOMAIN-SUFFIX,marmot-cloud.com
 
 # > 字节跳动 (抖音、火山引擎、穿山甲、汽水音乐)
-# [修复] bytedance.com / bytedance.net 已由前置 TikTok 订阅覆盖，删除以免遮蔽 TikTok 策略。
-# [保留] byteimg.com 不删：TikTok.lsr 只含 p1-tt / p26-tt 等个别 byteimg 主机，未覆盖整个后缀。
+# [复审修正] bytedance.com / bytedance.net 是抖音等国内业务共用域，先保留直连，不整条删；
+# TikTok 的 5 个 byteimg 精确主机另放 TikTokSupplement.list（Direct 之前、TikTok 策略），按实际命中记录再补精确例外。
+DOMAIN-SUFFIX,bytedance.com
+DOMAIN-SUFFIX,bytedance.net
 DOMAIN-SUFFIX,bytecdn.com
 DOMAIN-SUFFIX,bytednsdoc.com
 DOMAIN-SUFFIX,bytefae.com
@@ -212,6 +214,7 @@ DOMAIN-SUFFIX,digicert.cn
 DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,live.com
+# [例外] google.cn / gstatic.cn / googleapis.cn 虽与后置 Google 订阅重复，刻意放国内服务直连段，保留；只想切其中一个后缀时只改那一条。
 DOMAIN-SUFFIX,google.cn
 DOMAIN-SUFFIX,gstatic.cn
 DOMAIN-SUFFIX,googleapis.cn

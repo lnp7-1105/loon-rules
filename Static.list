@@ -36,7 +36,9 @@ DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,nflxext.com
 DOMAIN-SUFFIX,shopify.com
-# [修复说明] TikTok CDN/视频域交由前置 TikTok.lsr；tiktokminis.us 移至 TikTok 同策略补充列表。
+# [修复说明] TikTok CDN/视频域交由前置 TikTok.lsr。
+# [复审修正] tiktokminis.us 保留在原处：现有证据只证明该域下有 Minis 内容实例，不能认定它是 TikTok 登录/主视频流/推送必需端点；只有明确要 Minis 跟随 TikTok 出口时才移动。
+DOMAIN-SUFFIX,tiktokminis.us
 DOMAIN-SUFFIX,devvit.net
 DOMAIN-SUFFIX,redditspace.com
 

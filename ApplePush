@@ -1,7 +1,12 @@
-# [修复说明] push.apple.com 已由 Direct.list 的 apple.com 覆盖，删除重复项。
-# [修复说明] akadns.net 会误覆盖无关主机，收窄到仓库已有的 Apple 推送后缀。
+# [复审修正] push.apple.com 保留：ApplePush 独立保障推送，不依赖后置 Direct 的 apple.com。
+# [复审修正] push-apple.com.akadns.net 不覆盖 courier-push-apple.com.akadns.net，补精确主机。
+# [复审修正] 原 DOMAIN-KEYWORD,apple.com.edgekey.net 改为两个可核对边界的后缀。
+# [注意] Apple.lsr:1475 也有 DOMAIN-SUFFIX,akadns.net，只删这里收不住：Apple 订阅的自建副本也要同步移除该宽后缀。
+DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,push-apple.com.akadns.net
-DOMAIN-KEYWORD,apple.com.edgekey.net
+DOMAIN,courier-push-apple.com.akadns.net
+DOMAIN-SUFFIX,apple.com.edgekey.net
+DOMAIN-SUFFIX,apple.com.edgekey.net.globalredir.akadns.net
 
 IP-CIDR,17.249.0.0/16,no-resolve
 IP-CIDR,17.252.0.0/16,no-resolve
