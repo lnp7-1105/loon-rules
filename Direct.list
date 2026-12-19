@@ -351,9 +351,10 @@ DOMAIN-SUFFIX,zhishustar.com
 DOMAIN-SUFFIX,chaitin.cn
 
 # > 自建服务与抓包补充域
-# [例外·刻意] 381617.xyz 其余子域走 Proxy（见 Proxy.list），仅 emby / embyt 两个主机直连，保留。
+# [例外·刻意] 381617.xyz 其余子域走 Proxy（见 Proxy.list），仅 emby / embyt / cb 三个主机直连，保留。
 DOMAIN,emby.381617.xyz
 DOMAIN,embyt.381617.xyz
+DOMAIN,cb.381617.xyz
 DOMAIN-SUFFIX,comfylink.com
 DOMAIN-SUFFIX,floatingislandapps.com
 DOMAIN-SUFFIX,gxcould.com
