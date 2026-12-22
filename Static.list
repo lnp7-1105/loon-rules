@@ -25,6 +25,10 @@ DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,facebook.net
+DOMAIN,api.whatsapp.net
+DOMAIN,g.whatsapp.net
+DOMAIN,static.whatsapp.net
+DOMAIN,graph.whatsapp.com
 
 # > 游戏、社区、流媒体与电商后台
 DOMAIN-SUFFIX,steampowered.com
