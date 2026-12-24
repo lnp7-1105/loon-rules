@@ -201,7 +201,7 @@ DOMAIN-SUFFIX,elong.com
 DOMAIN-SUFFIX,maoyan.com
 DOMAIN-SUFFIX,zhipin.com
 
-# > Apple、微软、Google 国内服务与账号直连
+# > Apple、Google 国内服务与账号直连
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,icloud.com.cn
@@ -211,9 +211,6 @@ DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,ampaeservices.com
 DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,digicert.cn
-DOMAIN-SUFFIX,microsoft.com
-DOMAIN-SUFFIX,microsoftonline.com
-DOMAIN-SUFFIX,live.com
 # [例外] google.cn / gstatic.cn / googleapis.cn 虽与后置 Google 订阅重复，刻意放国内服务直连段，保留；只想切其中一个后缀时只改那一条。
 DOMAIN-SUFFIX,google.cn
 DOMAIN-SUFFIX,gstatic.cn

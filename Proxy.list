@@ -66,6 +66,9 @@ DOMAIN-SUFFIX,lightlayer.cn
 DOMAIN,cloudflare-imgbed-3uc.pages.dev
 
 # > 开发、效率、媒体与特定 CDN
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,microsoftonline.com
+DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,microsoftpersonalcontent.com
 DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,producthunt.com
